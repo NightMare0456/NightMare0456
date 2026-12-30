@@ -17,33 +17,26 @@ I enjoy building software, exploring artificial intelligence, and solving real-w
 
 ---
 
-
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-</p>
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 ### 🌐 Web Development
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### ⚙️ Tools & Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
@@ -51,14 +44,14 @@ I enjoy building software, exploring artificial intelligence, and solving real-w
 
 Here are some of my selected projects:
 
-| Project                                                                                                                                                         | Description                                                | Technologies   |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------- | :------------- |
-| [Clipping Algorithms](https://github.com/NightMare0456/Clipping_Algorithms)                                                                                     | Line and polygon clipping algorithm visualization          | C++, OpenGL    |
-| [KRYVA](https://github.com/NightMare0456/KRYVA)                                                                                                                 | Custom programming language with a native C++ backend      | C++            |
-| [Smart Village](https://github.com/NightMare0456/Smart-Village)                                                                                                 | Interactive smart village graphics simulation              | C++, OpenGL    |
-| [ProjectPilot](https://github.com/NightMare0456/ProjectPilot)                                                                                                   | Software engineering and project development tool          | See repository |
-| [Breast Cancer Diagnosis](https://github.com/NightMare0456/Breast-Cancer-Diagnosis-Using-Supervised-Machine-Learning-Benign-and-Malignant-Tumor-Classification) | Supervised machine learning classification project         | Python         |
-| [Heart Disease Prediction](https://github.com/NightMare0456/Heart-Disease-Prediction-Using-Machine-Learning)                                                    | Machine learning-based heart disease prediction experiment | Python         |
+| Project | Description | Technologies |
+|:---|:---|:---|
+| [Clipping Algorithms](https://github.com/NightMare0456/Clipping_Algorithms) | Line and polygon clipping algorithm visualization | C++, OpenGL |
+| [KRYVA](https://github.com/NightMare0456/KRYVA) | Custom programming language with a native C++ backend | C++ |
+| [Smart Village](https://github.com/NightMare0456/Smart-Village) | Interactive smart village graphics simulation | C++, OpenGL |
+| [ProjectPilot](https://github.com/NightMare0456/ProjectPilot) | Software engineering and project development tool | See repository |
+| [Breast Cancer Diagnosis](https://github.com/NightMare0456/Breast-Cancer-Diagnosis-Using-Supervised-Machine-Learning-Benign-and-Malignant-Tumor-Classification) | Supervised machine learning classification project | Python |
+| [Heart Disease Prediction](https://github.com/NightMare0456/Heart-Disease-Prediction-Using-Machine-Learning) | Machine learning-based heart disease prediction experiment | Python |
 
 👉 Explore all my projects: [GitHub Repositories](https://github.com/NightMare0456?tab=repositories)
 
@@ -78,14 +71,11 @@ Here are some of my selected projects:
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=NightMare0456&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=NightMare0456\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Statistics" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NightMare0456&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=NightMare0456\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NightMare0456&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=NightMare0456&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=NightMare0456\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NightMare0456&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=NightMare0456&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -102,16 +92,20 @@ Here are some of my selected projects:
 
 ## 🤝 Connect With Me
 
-\<p>   \<a href="[https://github.com/NightMare0456](https://github.com/NightMare0456)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="YOUR_PORTFOLIO_URL">     \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NightMare0456)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
 
 📧 **Email:** YOUR_EMAIL_ADDRESS
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Great things are built one line of code at a time."\</i>
-\</p>
+<p align="center">
+  <i>"Great things are built one line of code at a time."</i>
+</p>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.
-\</p>
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.
+</p>
