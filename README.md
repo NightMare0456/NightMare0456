@@ -104,7 +104,7 @@ Here are some of my selected projects:
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://asifbinsaif10.netlify.app/)
 
-📧 **Email:** YOUR_EMAIL_ADDRESS
+📧 **Email:** asifgalaxy2000@gmail.com
 
 ---
 
