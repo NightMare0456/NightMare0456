@@ -1,16 +1,34 @@
-## Hi there 👋
+Asif Bin Saif
+CSE Student | Aspiring Software Engineer
+Building software, exploring AI, and solving real-world problems through code.
 
-<!--
-**NightMare0456/NightMare0456** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
+- Computer Science and Engineering student.
+- Interested in Software Engineering, AI and Machine Learning.
+- Experienced with C++, Python and Web Development.
+- Building practical projects and learning new technologies.
+Technical Skills
+C++
+Python
+JavaScript
+HTML
+CSS
+PHP
+SQL
+OpenGL
+Git
+GitHub
 
-Here are some ideas to get you started:
+Featured Projects
+- Clipping Algorithms — Computer Graphics
+- KRYVA — Custom Programming Language
+- Smart Village — OpenGL
+- ProjectPilot — Software Engineering
+- Machine Learning Projects
+Currently Learning
+- Advanced Data Structures and Algorithms
+- Backend Development
+- Machine Learning and AI Engineering
+Connect With Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+GitHub · LinkedIn · Portfolio
