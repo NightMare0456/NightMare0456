@@ -68,14 +68,13 @@ Here are some of my selected projects:
 - ☁️ Cloud and DevOps Fundamentals
 
 ---
-
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NightMare0456&show_icons=true&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NightMare0456&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NightMare0456\&theme=tokyonight)" width="100%" alt="GitHub Profile Summary" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NightMare0456&layout=compact&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NightMare0456&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NightMare0456\&theme=tokyonight)" height="180" alt="GitHub Statistics" />   \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NightMare0456&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NightMare0456\&theme=tokyonight)" height="180" alt="Most Used Languages" /> \</p>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=NightMare0456&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=NightMare0456&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=NightMare0456\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
 
 ---
 
